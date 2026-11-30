@@ -116,9 +116,9 @@ Under `## New This Month`, add at the top:
 The <API NAME> API is now generally available. For more information, see [<API NAME>](/api-reference/path/to/file.html).
 ```
 
-**5b — Remove from Planned Changes (Preview) table**
+**5b — Remove from Previews table**
 
-If the API had a Preview entry in prior months, find and remove its row from the Planned Changes table in the current month's RN file. The row will look like:
+If the API had a Preview entry in prior months, find and remove its row from the Previews table in the current month's RN file. The row will look like:
 
 ```
 |[Month YYYY](/tools-support/release-notes/api/YYYY-MM-DD.html)|Preview of <API NAME>|...|
