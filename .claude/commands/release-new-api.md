@@ -90,15 +90,21 @@ If no matching version group exists, add one at the correct version position:
 
 ## Step 4 — Add scopes
 
-**Skip this step if** `New scopes` is `none`.
+In `src/api-reference/authentication/app-center-learn-more.markdown`:
 
-In `src/api-reference/authentication/app-center-learn-more.markdown`, add each new scope to the scopes table. Each scope needs an anchor tag:
+**If `New scopes` is provided:** add each new scope to the scopes table in alphabetical order. Each scope needs an anchor tag:
 
 ```markdown
-<a name="scope-name"></a>scope.name | Description of what the scope allows.
+<a name="scope-name"></a>scope.name | Description of what the scope allows. | <API NAME>
 ```
 
-Find the correct alphabetical position in the table and add the row there.
+**If `New scopes` is `none`:** check whether the API uses any existing scopes already in the table. If so, add the API name to the **APIs** column of each relevant scope row. For example:
+
+```markdown
+expense.report.read | Get information about expense reports. | Comments v4, Reports v4, <API NAME>
+```
+
+If the APIs column does not exist in the current table format, add the API name as a note in the description cell.
 
 ---
 
@@ -113,9 +119,14 @@ Under `## New This Month`, add at the top:
 ```markdown
 ### Now Available: <API NAME>
 
-The <API NAME> API is now generally available. For more information, see [<API NAME>](/api-reference/path/to/file.html).
+<Use the same description text from the Preview entry, adjusted to present tense.>
 ```
 
+**Style rules for the body text:**
+- Use the Preview entry text as the base — adjust verb tenses to present (e.g. "provides" not "will provide")
+- **Never use "now" in the body text** — the section title already says "Now Available"
+- Do not write phrases like "is now available", "now provides", "now supports" — rewrite to avoid them
+- Examples of what to avoid: ~~"The Trips v5 API now provides customers..."~~, ~~"Detokenizer v5 is now available..."~~
 **5b — Remove from Previews table**
 
 If the API had a Preview entry in prior months, find and remove its row from the Previews table in the current month's RN file. The row will look like:
