@@ -7,7 +7,7 @@ layout: reference
 
 ## <a name="introduction"></a>Introduction
 
-The event-driven Trips v5 API provides a scalable way for partners to retrieve near real-time updates for trips that are created, updated, deleted, or anonymized. When a trip event is received, use the trip identifier and the event `href` to retrieve the current trip record with `GET /v5/trips/{tripID}`.
+The event-driven Trips v5 API provides a scalable way for partners to retrieve near real-time updates for trips that are created, updated, deleted, or anonymized. When a trip event is received, use the trip identifier and the event `href` to retrieve the current trip record with `GET /travel/v5/trips/{tripID}`.
 
 Trips v5 is available in the US2, EU2, and APJ1 data centers.
 
@@ -45,7 +45,7 @@ After receiving an event with an `href`, use the URL to call the Trips v5 API. T
 Example request:
 
 ```http
-GET https://us2.api.concursolutions.com/v5/trips/{tripID}
+GET https://us2.api.concursolutions.com/travel/v5/trips/{tripID}
 Accept: application/json
 Authorization: Bearer <JWT Token>
 ```
